@@ -1,0 +1,14 @@
+{
+    "session": {
+        "restore_on_startup": 4,
+        "startup_urls": [
+            "https://test.graphik.gpn.supply/app/tasks"
+        ]
+    },
+    "signon.rememberSignons": false,
+    "browser.download.folderList": 2,
+    "browser.download.dir": "%USERPROFILE%\\Downloads\\Graphik",
+    "browser.download.useDownloadDir": true,
+    "browser.shell.checkDefaultBrowser": false,
+    "browser.cache.disk.capacity": 524288
+}

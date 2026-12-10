@@ -1,0 +1,7 @@
+psutil
+qtpy
+totally-fake-package-xyz
+
+from deploy_graphik import install_python_packages
+installed = install_python_packages()
+print("Установлено:", installed)

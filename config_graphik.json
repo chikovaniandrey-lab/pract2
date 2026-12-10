@@ -1,0 +1,36 @@
+{
+    "app_name": "Graphik_Workstation",
+    "version": "2.3.1",
+    "system_requirements": {
+        "os": "Windows",
+        "ram_gb": 8,
+        "disk_free_gb": 64
+    },
+    "graphik_server": {
+        "url": "https://test.graphik.gpn.supply",
+        "api_endpoint": "/api/v1",
+        "timeout_sec": 30,
+        "auth": {
+            "default_login": "test_01",
+            "default_password": "tesT_01345678910"
+        }
+    },
+    "local_paths": {
+        "templates_dir": "%USERPROFILE%\\GraphikTemplates",
+        "config_dir": "%APPDATA%\\Graphik",
+        "cache_dir": "%LOCALAPPDATA%\\Graphik\\Cache",
+        "backup_dir": "%USERPROFILE%\\GraphikBackup",
+        "logs_dir": "%USERPROFILE%\\GraphikLogs"
+    },
+    "templates": [
+        "sop_standards.xlsx",
+        "transport_types.xlsx",
+        "vehicle_schedule.xlsx",
+        "prr_report_template.xlsx"
+    ],
+    "python_packages": [
+        "requests==2.31.0",
+        "psutil==5.9.6",
+        "openpyxl==3.1.2"
+    ]
+}

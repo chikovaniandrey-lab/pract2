@@ -1,0 +1,24 @@
+{
+    "session": {
+        "restore_on_startup": 4,
+        "startup_urls": [
+            "https://test.graphik.gpn.supply/app/tasks"
+        ]
+    },
+    "credentials_enable_service": false,
+    "password_manager_enabled": false,
+    "download": {
+        "default_directory": "%USERPROFILE%\\Downloads\\Graphik",
+        "prompt_for_download": false
+    },
+    "browser": {
+        "check_default_browser": false
+    },
+    "opera": {
+        "disable_news": true,
+        "disable_crypto": true
+    },
+    "cache": {
+        "size_mb": 256
+    }
+}
